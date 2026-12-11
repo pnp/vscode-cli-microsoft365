@@ -754,6 +754,36 @@
       "source": "script-samples"
     },
     {
+      "title": "Export Intune PowerShell scripts to local storage",
+      "url": "https://pnp.github.io/script-samples/intune-export-powershell-scripts/README.html",
+      "rawUrl": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/intune-export-powershell-scripts/README.md",
+      "description": "Exports Intune PowerShell scripts to local storage.",
+      "image": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/intune-export-powershell-scripts/assets/preview.png",
+      "type": [
+        "powershell"
+      ],
+      "tabTag": [
+        "#tab/cli-m365-ps"
+      ],
+      "authors": [
+        {
+          "name": "Sujin Nelladath",
+          "pictureUrl": "https://github.com/nelladath.png"
+        }
+      ],
+      "tags": [
+        "Connect-MgGraph",
+        "Invoke-MgGraphRequest",
+        "DeviceManagementScripts.Read.All",
+        "DeviceManagementConfiguration.Read.All",
+        "app registration",
+        "delegated permission",
+        "application permission"
+      ],
+      "createDate": "2026-11-13",
+      "source": "script-samples"
+    },
+    {
       "title": "Get Unified log for SharePoint DLP Exchange and Entra",
       "url": "https://pnp.github.io/script-samples/m365-get-unifiedlog-spo-dlp-exchange-entra/README.html",
       "rawUrl": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/m365-get-unifiedlog-spo-dlp-exchange-entra/README.md",
@@ -780,6 +810,37 @@
         "m365 login"
       ],
       "createDate": "2024-01-27",
+      "source": "script-samples"
+    },
+    {
+      "title": "Set Out of Office for a user's mailbox using the Microsoft Graph API",
+      "url": "https://pnp.github.io/script-samples/m365-set-out-of-office/README.html",
+      "rawUrl": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/m365-set-out-of-office/README.md",
+      "description": "Sets the Out of Office status for a user's mailbox using the Microsoft Graph.",
+      "image": "https://raw.githubusercontent.com/pnp/script-samples/main/scripts/m365-set-out-of-office/assets/preview.png",
+      "type": [
+        "powershell"
+      ],
+      "tabTag": [
+        "#tab/cli-m365-ps"
+      ],
+      "authors": [
+        {
+          "name": "Sujin Nelladath",
+          "pictureUrl": "https://github.com/nelladath.png"
+        }
+      ],
+      "tags": [
+        "Connect-MgGraph",
+        "Invoke-MgGraphRequest",
+        "User.Read.All",
+        "MailboxSettings.ReadWrite",
+        "requiredResourceAccess",
+        "app registration",
+        "delegated permission",
+        "application permission"
+      ],
+      "createDate": "2026-11-21",
       "source": "script-samples"
     },
     {
