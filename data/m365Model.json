@@ -886,6 +886,11 @@
       "docs": "https://pnp.github.io/cli-microsoft365/cmd/flow/flow-remove"
     },
     {
+      "name": "flow set",
+      "url": "https://raw.githubusercontent.com/pnp/cli-microsoft365/main/docs/docs/cmd/flow/flow-set.mdx",
+      "docs": "https://pnp.github.io/cli-microsoft365/cmd/flow/flow-set"
+    },
+    {
       "name": "graph changelog list",
       "url": "https://raw.githubusercontent.com/pnp/cli-microsoft365/main/docs/docs/cmd/graph/changelog/changelog-list.mdx",
       "docs": "https://pnp.github.io/cli-microsoft365/cmd/graph/changelog/changelog-list"
